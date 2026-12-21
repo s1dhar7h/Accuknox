@@ -24,7 +24,7 @@ case $choice in
 	;;
 
 2)
-	bucket="s3://my-backup-bucket/Accuknox"
+	bucket="s3://sidharth-demo/Accuknox"
 
 	echo -e "\e[33mStarting AWS S3 Backup...\e[m"
 	
